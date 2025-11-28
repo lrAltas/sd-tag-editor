@@ -1,0 +1,6 @@
+tag,category,post_count,aliases,is_locked,antecedent_alias
+long_hair,0,120000,longhair|very_long_hair,0,
+cute,0,80000,,0,
+cel_shading,0,30000,celshade,0,
+soft_lighting,0,15000,softlight,0,
+high_saturation,0,9000,,0,
